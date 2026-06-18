@@ -1,0 +1,30 @@
+{
+  "description": "差旅报销费用科目示例数据（测试用）。在提示词①中作为科目对照表，让模型把每张收据归类到对应代码。",
+  "currency": "USD",
+  "expenseAccounts": [
+    {
+      "code": "5001",
+      "name": "餐饮与招待",
+      "nameEn": "Meals & Entertainment",
+      "examples": ["餐厅", "咖啡", "团队聚餐", "商务宴请"]
+    },
+    {
+      "code": "5002",
+      "name": "机票",
+      "nameEn": "Airfare",
+      "examples": ["航空公司机票", "值机", "行李托运费"]
+    },
+    {
+      "code": "5003",
+      "name": "地面交通",
+      "nameEn": "Ground Transportation",
+      "examples": ["出租车", "网约车", "火车", "地铁", "停车", "租车", "油费"]
+    },
+    {
+      "code": "5004",
+      "name": "住宿",
+      "nameEn": "Hotel & Lodging",
+      "examples": ["酒店", "民宿"]
+    }
+  ]
+}
