@@ -143,9 +143,4 @@ Copilot Studio **无法直接把内存里的文件**展示给用户，所以：
 - **OneDrive for Business**（文件存储）
 - 提示词背后由代码解释器自动生成 **Python / pandas** 代码产出 Excel
 
----
 
-## 八、致谢与说明
-
-- 原始教程与示例文件作者：**Matthew Devaney** — [博客原文](https://www.matthewdevaney.com/secret-way-to-create-excel-file-using-copilot-studio-prompts/)、[视频](https://youtu.be/JMlUcxqnU30)、[原始仓库](https://github.com/matthewdevaney/Copilot-Studio-Tutorials)。
-- 本仓库为**个人学习用中文重制版**，`samples/` 下两个 PDF 来自原作者仓库，版权归原作者所有，仅用于学习与演示。
